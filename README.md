@@ -33,6 +33,10 @@ The application uses SQLite and entity framework. Aspire is used to bootstrap al
 
 To run the application, run the [TodoApp.AppHost](TodoApp.AppHost) project. This uses Aspire to run both the [Todo.Web/Server](Todo.Web/Server) and [Todo.Api](Todo.Api).
 
+```
+dotnet run --project TodoApp.AppHost
+```
+
 ## Optional
 
 ### Using the API standalone
